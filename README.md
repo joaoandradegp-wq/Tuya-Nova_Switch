@@ -7,10 +7,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Ativo-success">
   <img src="https://img.shields.io/badge/Plataforma-Windows-blue">
-  <img src="https://img.shields.io/badge/Linguagem-Python-orange">
-  <img src="https://img.shields.io/badge/Interface-Tkinter-lightgrey">
+    <img src="https://img.shields.io/badge/Interface-Tkinter-lightgrey">
   <img src="https://img.shields.io/badge/Integra%C3%A7%C3%A3o-Tuya-FF4800">
-  <img src="https://img.shields.io/badge/Idioma%20do%20App-PT--BR-purple">
+  <img src="https://img.shields.io/badge/Idioma-PT--BR-purple">
 </p>
 
 ---
