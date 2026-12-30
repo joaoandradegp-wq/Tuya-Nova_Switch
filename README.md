@@ -1,44 +1,44 @@
 <h1 align="center">💡 Tuya Nova Switch</h1>
 
 <p align="center">
-  Tuya Nova Switch is a Windows app that turns Tuya-based Wi-Fi switches, such as the NovaDigital Mini 1CH, on and off directly over the local network. Commands go straight from the PC to the switch, and the internet is only needed to fetch the local key of each device.
+  O Tuya Nova Switch é um aplicativo para Windows que liga e desliga interruptores Wi-Fi baseados em Tuya, como o NovaDigital Mini 1CH, diretamente pela rede local. Os comandos vão direto do PC para o interruptor, e a internet só é necessária para obter a chave local de cada aparelho.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Active-success">
-  <img src="https://img.shields.io/badge/Platform-Windows-blue">
-  <img src="https://img.shields.io/badge/Language-Python-orange">
+  <img src="https://img.shields.io/badge/Status-Ativo-success">
+  <img src="https://img.shields.io/badge/Plataforma-Windows-blue">
+  <img src="https://img.shields.io/badge/Linguagem-Python-orange">
   <img src="https://img.shields.io/badge/Interface-Tkinter-lightgrey">
-  <img src="https://img.shields.io/badge/Integration-Tuya-FF4800">
-  <img src="https://img.shields.io/badge/App%20Language-PT--BR-purple">
+  <img src="https://img.shields.io/badge/Integra%C3%A7%C3%A3o-Tuya-FF4800">
+  <img src="https://img.shields.io/badge/Idioma%20do%20App-PT--BR-purple">
 </p>
 
 ---
 
-## ✨ Features
+## ✨ Funcionalidades
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🏠 LOCAL CONTROL
+#### 🏠 CONTROLE LOCAL
 
 <ul>
-<li>Turns each switch on or off over the LAN</li>
-<li>Shows the real state, refreshed every 5 seconds</li>
-<li>Turns all switches on or off at once, after confirmation</li>
-<li>Keeps working without internet once the keys are saved</li>
+<li>Liga ou desliga cada interruptor pela rede local</li>
+<li>Mostra o estado real, atualizado a cada 5 segundos</li>
+<li>Liga ou desliga todos os interruptores de uma vez, após confirmação</li>
+<li>Continua funcionando sem internet depois que as chaves são salvas</li>
 </ul><br>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔑 QR CODE LOGIN
+#### 🔑 LOGIN POR QR CODE
 
 <ul>
-<li>Gets the local keys through the Tuya Smart or Smart Life app</li>
-<li>No Tuya developer account required</li>
-<li>Remembers the user code until you log out</li>
+<li>Obtém as chaves locais pelo app Tuya Smart ou Smart Life</li>
+<li>Não exige conta de desenvolvedor da Tuya</li>
+<li>Guarda o código de usuário até você deslogar</li>
 </ul><br>
 
 </td>
@@ -46,24 +46,24 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 🔎 NETWORK DISCOVERY
+#### 🔎 BUSCA NA REDE
 
 <ul>
-<li>Scans the local network for Tuya devices</li>
-<li>Identifies each switch by its own key</li>
-<li>Connects right away using the last known IP</li>
-<li>Searches again when the router changes an IP</li>
+<li>Procura aparelhos Tuya na rede local</li>
+<li>Identifica cada interruptor pela própria chave</li>
+<li>Conecta na hora usando o último IP conhecido</li>
+<li>Procura de novo quando o roteador muda um IP</li>
 </ul><br>
 
 </td>
 <td width="50%" valign="top">
 
-#### 📁 DATA FILE
+#### 📁 ARQUIVO DE DADOS
 
 <ul>
-<li>Stores the user code, switches and keys in a single JSON file</li>
-<li>The location can be changed, including to a network folder</li>
-<li>Never overwrites a file it could not read</li>
+<li>Guarda o código de usuário, os interruptores e as chaves em um único arquivo JSON</li>
+<li>O local pode ser alterado, inclusive para uma pasta de rede</li>
+<li>Nunca sobrescreve um arquivo que não conseguiu ler</li>
 </ul><br>
 
 </td>
@@ -72,58 +72,58 @@
 
 ---
 
-## 📸 Pictures
+## 📸 Imagens
 
 <p align="center">
-<img width="600" alt="Main window" src="docs/images/main-window.png" />
+<img width="600" alt="Janela principal" src="docs/images/main-window.png" />
 <br>
-<img width="380" alt="QR Code login" src="docs/images/get-keys.png" />
-<img width="350" alt="Settings" src="docs/images/settings.png" />
+<img width="380" alt="Login por QR Code" src="docs/images/get-keys.png" />
+<img width="350" alt="Configurações" src="docs/images/settings.png" />
 </p>
 
 ---
 
-## 🚀 How to Run
+## 🚀 Como Executar
 
-### 1️⃣ Install and open
+### 1️⃣ Instalar e abrir
 
-Install [Python 3](https://www.python.org/downloads/), download this repository and run `Nova_Switch.bat`. The libraries are installed on the first run.
+Instale o [Python 3](https://www.python.org/downloads/), baixe este repositório e execute o `Nova_Switch.bat`. As bibliotecas são instaladas na primeira execução.
 
-It can also be started from the terminal:
+Também é possível iniciar pelo terminal:
 
 ```bash
 pip install -r requirements.txt
 python nova_switch.py
 ```
 
-### 2️⃣ Get the keys
+### 2️⃣ Obter as chaves
 
-1. In the Tuya Smart or Smart Life app, open **Me > Settings > Account and Security > User Code**.
-2. In the program, click **Obter chaves** (Get keys) and enter the code.
-3. Scan the QR Code with the phone app and confirm.
+1. No app Tuya Smart ou Smart Life, abra **Eu > engrenagem > Conta e segurança > Código de usuário (User Code)**.
+2. No programa, clique em **Obter chaves** e informe o código.
+3. Leia o QR Code com o app do celular e confirme.
 
 > [!NOTE]
-> The switches must be paired with **Tuya Smart** or **Smart Life**. The NovaDigital app cannot authorize this login, so a switch paired there must be removed and paired again.
+> Os interruptores precisam estar pareados com o **Tuya Smart** ou o **Smart Life**. O app NovaDigital não consegue autorizar esse login, então um interruptor pareado nele precisa ser removido e pareado novamente.
 
-### 3️⃣ Control the switches
+### 3️⃣ Controlar os interruptores
 
-Click the button next to each switch to turn it on (**LIGADO**) or off (**DESLIGADO**).
+Clique no botão ao lado de cada interruptor para ligá-lo (**LIGADO**) ou desligá-lo (**DESLIGADO**).
 
 ---
 
-## ⚙️ Configuration
+## ⚙️ Configuração
 
-| File | Description |
+| Arquivo | Descrição |
 |---|---|
-| `interruptores.json` | User code, switches and local keys. Created automatically, following `interruptores.example.json` |
-| `nova_switch.cfg` | Location of the data file, when changed in **Configurações** (Settings) |
+| `interruptores.json` | Código de usuário, interruptores e chaves locais. Criado automaticamente, no formato de `interruptores.example.json` |
+| `nova_switch.cfg` | Local do arquivo de dados, quando alterado em **Configurações** |
 
 > [!WARNING]
-> `interruptores.json` contains the keys that control your devices. It is already in `.gitignore` and should never be published.
+> O `interruptores.json` contém as chaves que controlam seus aparelhos. Ele já está no `.gitignore` e nunca deve ser publicado.
 
 ---
 
-## 🛠️ Technologies
+## 🛠️ Tecnologias
 
 <ul>
   <li>Python</li>
@@ -136,17 +136,17 @@ Click the button next to each switch to turn it on (**LIGADO**) or off (**DESLIG
 
 ---
 
-## ⚠️ Notes
+## ⚠️ Observações
 
-- The PC and the switches must be on the same network. Guest networks and VPNs can prevent the discovery.
-- Close the phone app if a switch does not respond, because it accepts only a few connections at a time.
-- The local key changes whenever a switch is paired again. When that happens, get the keys again.
-- Tested with the NovaDigital Mini 1CH. Other single-channel Tuya switches may work, but were not tested.
-- The login uses the public ID that Tuya provides for Home Assistant, so this name may appear on the phone.
-- Independent project, not affiliated with Tuya or NovaDigital.
+- O PC e os interruptores precisam estar na mesma rede. Redes de convidados e VPNs podem impedir a busca.
+- Feche o app do celular se um interruptor não responder, pois ele aceita poucas conexões ao mesmo tempo.
+- A chave local muda sempre que um interruptor é pareado de novo. Quando isso acontecer, obtenha as chaves novamente.
+- Testado com o NovaDigital Mini 1CH. Outros interruptores Tuya de um canal podem funcionar, mas não foram testados.
+- O login usa o ID público que a Tuya fornece para o Home Assistant, então esse nome pode aparecer no celular.
+- Projeto independente, sem vínculo com a Tuya ou a NovaDigital.
 
 ---
 
 <p align="center">
-  Built to keep your switches under local control. 💡
+  Feito para manter seus interruptores sob controle local. 💡
 </p>
