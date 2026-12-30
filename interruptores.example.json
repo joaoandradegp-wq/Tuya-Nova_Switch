@@ -1,0 +1,13 @@
+{
+  "codigo_usuario": "YOUR_USER_CODE",
+  "interruptores": [
+    {
+      "nome": "Living Room Fan",
+      "id": "YOUR_DEVICE_ID",
+      "ip": "192.168.0.50",
+      "versao": "3.3",
+      "dp": 1,
+      "chave": "YOUR_LOCAL_KEY"
+    }
+  ]
+}
